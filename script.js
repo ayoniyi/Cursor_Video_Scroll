@@ -54,9 +54,9 @@ document.addEventListener("DOMContentLoaded", () => {
     .to(
       ".hero h1 ",
       {
-        borderWidth: "2px",
-        borderStyle: "solid",
-        borderColor: "#000",
+        // borderWidth: "2px",
+        // borderStyle: "solid",
+        // borderColor: "#000",
         duration: 0.75,
         stagger: 0.07,
         delay: 1.3,
